@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Lutfiana Putri Amalia</title>
+  <meta name="description" content="Portofolio Lutfiana Putri Amalia - mahasiswi S1 Sistem Informasi, Universitas Pamulang Kampus Serang. Terbuka untuk magang Product Management, Project Management, Data Analyst, dan Data Science.">
+
+  <!-- Font: Poppins (isi & hero), Anton (judul section), Lora italic (subjudul). Jika offline, font cadangan sistem dipakai. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Lora:ital,wght@1,400;1,500&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome (ikon kontak) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Bootstrap 5 (CDN; jika gagal dimuat otomatis memakai salinan lokal css/vendor) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" onerror="this.onerror=null;this.href='css/vendor/bootstrap.min.css'">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#about">Lewati ke konten</a>
+
+  <!-- ================= NAVBAR (sticky) ================= -->
+  <nav class="navbar navbar-expand-xl sticky-top" id="navbar" aria-label="Navigasi utama">
+    <div class="container-fluid px-3 px-xl-4">
+      <a href="#home" class="navbar-brand nav-link-scroll" id="brand">Lutfiana P.A.</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a href="#about" class="nav-link nav-link-scroll">About Me</a></li>
+          <li class="nav-item"><a href="#experience" class="nav-link nav-link-scroll">Experience &amp; Education</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link nav-link-scroll">Projects</a></li>
+          <li class="nav-item"><a href="#certifications" class="nav-link nav-link-scroll">Certifications</a></li>
+          <li class="nav-item"><a href="#organizations" class="nav-link nav-link-scroll">Organizations &amp; Volunteering</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link nav-link-scroll">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero" id="home">
+    <svg class="hero-curves" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M-50 640 C 300 420, 560 780, 900 520 S 1360 300, 1500 420"/>
+      <path d="M-50 700 C 320 500, 600 840, 940 580 S 1380 360, 1500 480"/>
+      <path d="M-50 760 C 340 580, 640 900, 980 640 S 1400 420, 1500 540"/>
+      <path d="M-50 180 C 260 60, 560 300, 880 150 S 1300 40, 1500 140"/>
+      <path d="M-50 120 C 280 0, 580 240, 900 90 S 1320 -20, 1500 80"/>
+    </svg>
+
+    <p class="hero-title" aria-hidden="true">PORTOFOLIO</p>
+    <h1 class="sr-only">Portfolio Lutfiana Putri Amalia</h1>
+
+    <!-- GANTI FOTO: timpa file assets/img/hero/foto-hero.png dengan PNG transparan (potongan badan atas).
+         Jika file tidak ada, JS otomatis memakai siluet placeholder. -->
+    <img class="hero-photo" id="heroPhoto" src="assets/img/hero/foto-hero.png"
+         alt="Foto Lutfiana Putri Amalia, berhijab abu-abu dan mengenakan kemeja denim, berdiri menghadap depan">
+
+    <a class="hero-intern nav-link-scroll" href="#contact">Open to Internship</a>
+
+    <div class="hero-bottom">
+      <p class="hero-name">LUTFIANA PUTRI AMALIA</p>
+      <p class="hero-role" id="heroRole">PRODUCT&nbsp;MANAGEMENT | PROJECT&nbsp;MANAGEMENT
+DATA&nbsp;ANALYST | DATA&nbsp;SCIENCE</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= 1. ABOUT ME ================= -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="about-title">About Me</h2>
+          <p class="subtitle" id="aboutSub"></p>
+        </div>
+
+        <div class="row align-items-center g-4 g-lg-5 reveal">
+          <div class="col-md-5 col-lg-4"><figure class="about-photo">
+            <img id="aboutPhoto" src="assets/img/hero/foto-hero.png" alt="Potret Lutfiana Putri Amalia" loading="lazy">
+          </figure></div>
+          <div class="col-md-7 col-lg-8"><div class="about-text">
+            <p id="aboutSummary"></p>
+            <blockquote id="aboutQuote"></blockquote>
+          </div></div>
+        </div>
+
+        <div class="row g-3 mt-4 reveal" id="statsGrid" aria-label="Capaian utama"></div>
+
+        <h3 class="block-title reveal">Skills &amp; Tools</h3>
+        <div class="filter-bar reveal" id="skillFilters" role="group" aria-label="Filter kategori skill"></div>
+        <div class="skills reveal" id="skillsWrap"></div>
+      </div>
+    </section>
+
+    <!-- ================= 2. EXPERIENCE & EDUCATION ================= -->
+    <section class="section alt" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="exp-title">Experience &amp; Education</h2>
+          <p class="subtitle" id="expSub"></p>
+        </div>
+        <h3 class="block-title reveal">Experience</h3>
+        <ol class="timeline reveal" id="timeline"></ol>
+
+        <h3 class="block-title edu-title reveal">Education</h3>
+        <div class="edu-row reveal">
+          <p><strong>Universitas Pamulang</strong><br>Bachelor of Information Systems | GPA 3.81/4.00</p>
+          <p class="edu-meta">Serang, Banten<br>Sep 2024 - Present</p>
+        </div>
+        <div class="edu reveal">
+          <p class="edu-sub" id="eduSub"></p>
+          <div class="row g-3" id="eduGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. PROJECTS ================= -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="projects-title">Projects</h2>
+          <p class="subtitle" id="projectsSub"></p>
+        </div>
+
+        <div class="toolbar reveal">
+          <ul class="nav nav-pills" id="projectTabs" role="tablist" aria-label="Jenis proyek">
+            <li class="nav-item" role="presentation"><button class="nav-link active" type="button" role="tab" aria-selected="true" data-tab="all">Semua</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" type="button" role="tab" aria-selected="false" data-tab="project">Project</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" type="button" role="tab" aria-selected="false" data-tab="competition">Competition</button></li>
+          </ul>
+          <label class="search">
+            <span class="sr-only">Cari proyek</span>
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input type="search" class="form-control rounded-pill" id="projectSearch" placeholder="Cari judul atau tag proyek..." autocomplete="off">
+          </label>
+          <label class="select-wrap">
+            <span class="sr-only">Filter tag</span>
+            <select class="form-select rounded-pill" id="projectTag"></select>
+          </label>
+        </div>
+        <p class="result-info" id="projectInfo" aria-live="polite"></p>
+        <div class="row g-4" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= 4. CERTIFICATIONS ================= -->
+    <section class="section alt" id="certifications" aria-labelledby="cert-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="cert-title">Certifications</h2>
+          <p class="subtitle" id="certSub"></p>
+        </div>
+        <div class="toolbar reveal">
+          <label class="search">
+            <span class="sr-only">Cari sertifikat</span>
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input type="search" class="form-control rounded-pill" id="certSearch" placeholder="Cari nama sertifikat..." autocomplete="off">
+          </label>
+        </div>
+        <p class="result-info" id="certInfo" aria-live="polite"></p>
+        <div class="row g-4" id="certGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= 5. ORGANIZATIONS ================= -->
+    <section class="section" id="organizations" aria-labelledby="org-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="org-title">Organizations &amp; Volunteering</h2>
+          <p class="subtitle" id="orgSub"></p>
+        </div>
+        <div class="filter-bar reveal" id="orgFilters" role="group" aria-label="Filter tag organisasi"></div>
+        <p class="result-info" id="orgInfo" aria-live="polite"></p>
+        <div class="row g-4" id="orgGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= 6. CONTACT ================= -->
+    <section class="section alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="contact-title">Contact Me</h2>
+          <p class="subtitle" id="contactSub"></p>
+        </div>
+
+        <div class="open-intern reveal">
+          <h3>Open to Internship</h3>
+          <p>Product Management · Project Management · Data Analyst · Data Science</p>
+          <p class="slogan">Menjembatani data, produk, dan tim, dari memahami masalah hingga mengawal hasil.</p>
+        </div>
+        <div class="contact-buttons reveal" id="contactButtons"></div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <p>&copy; <span id="footerYear">2026</span> Lutfiana Putri Amalia &middot; Portfolio</p>
+      <div class="d-flex flex-wrap gap-2">
+        <button class="btn btn-sand rounded-pill to-top" type="button" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Kembali ke atas</button>
+      </div>
+    </div>
+  </footer>
+
+  <button class="fab to-top" id="fabTop" type="button" aria-label="Kembali ke atas" title="Kembali ke atas"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+
+  <!-- ================= MODAL & TOAST ================= -->
+  <div class="modal fade" id="modal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg" id="modalBox">
+      <div class="modal-content">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup (Esc)"></button>
+        <div class="modal-body p-0" id="modalBody"></div>
+      </div>
+    </div>
+  </div>
+  <div class="app-toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- jQuery lokal -->
+  <script src="js/jquery.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/vendor/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
