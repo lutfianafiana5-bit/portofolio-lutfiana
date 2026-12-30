@@ -261,3 +261,4 @@ blockquote{margin-top:1.5rem;padding-left:1.2rem;border-left:5px solid var(--ora
 .contact-email{text-align:center;margin-top:1rem;font-size:.95rem;user-select:all}
 .edu-meta{text-align:right}
 @media (max-width:575px){.edu-meta{text-align:left}}
+.case-fig{margin:0 0 1.25rem}.case-fig img{width:100%;height:auto;border-radius:10px;border:1px solid var(--navy-soft)}.case-fig figcaption{font-size:.85rem;margin-top:.4rem;color:var(--navy)}

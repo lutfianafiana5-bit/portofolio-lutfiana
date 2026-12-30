@@ -73,7 +73,11 @@ function makeTags(list) {
 // Merender blok konten (paragraf / list / sub-judul) ke dalam container.
 function renderBlocks(blocks, container) {
   blocks.forEach(function (b) {
-    if (b.t === 'p') container.appendChild(el('p', { className: b.em ? 'em' : '', text: b.text }));
+    if (b.t === 'img') container.appendChild(el('figure', { className: 'case-fig' }, [
+      el('a', { attrs: { href: b.src, target: '_blank', rel: 'noopener', title: 'Buka ukuran penuh' } }, [el('img', { attrs: { src: b.src, alt: b.text, loading: 'lazy' } })]),
+      el('figcaption', { text: b.text + ' Klik untuk memperbesar.' })
+    ]));
+    else if (b.t === 'p') container.appendChild(el('p', { className: b.em ? 'em' : '', text: b.text }));
     else if (b.t === 'h') container.appendChild(el('h5', { text: b.text }));
     else {
       const list = el(b.t === 'ol' ? 'ol' : 'ul');

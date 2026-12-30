@@ -93,12 +93,99 @@ const PROJECTS_SEED = [
   "tags":["Product Management","PRD","Roadmap","Agile"],"date":"2026",
   "summary":"Studi kasus Path Project Product Manager: merancang MVP agar pengukuran dampak ide inovasi menjadi langkah wajib yang terjadwal dan terverifikasi.",
   "details":[{"label":"ROLE","value":"Product Manager, tim Kelompok 2"},{"label":"PERIODE","value":"Desember 2026"},{"label":"TOOLS","value":"Jira, PRD, MoSCoW, AARRR"}],"link":null,
-  "sections":[
-   {"heading":"Masalah","blocks":[{"t":"p","text":"Berdasarkan data studi kasus, dari 72 ide yang sudah diimplementasikan hanya 18 (25%) yang memiliki laporan dampak bisnis."}]},
-   {"heading":"Solusi MVP","blocks":[{"t":"ol","items":["Rencana pengukuran ditetapkan saat ide berstatus Diimplementasikan","Idea Owner mengirim laporan berisi angka dan bukti sesuai jadwal","Innovation Manager memverifikasi, dan nilai terverifikasi dicatat terpisah dari nilai klaim"]}]},
-   {"heading":"Deliverables Tim","blocks":[{"t":"ul","items":["PRD dengan persona, problem statement, dan value proposition","Matriks prioritas MoSCoW dan roadmap rilis","Backlog Jira: 4 epic dan 10 user story (simulasi perencanaan Agile)","North Star Metric dan metrik AARRR"]}]},
-   {"heading":"Target yang Diusulkan","blocks":[{"t":"p","text":"Menaikkan ide dengan dampak terverifikasi dari 25% menjadi 60%. Ini target rancangan, belum hasil implementasi."}]}
-  ]},
+  "sections": [
+ {
+  "heading": "Ringkasan",
+  "blocks": [
+   {
+    "t": "p",
+    "text": "Impact Loop adalah rancangan MVP agar setiap ide yang sudah diimplementasikan di IdeaBox memiliki rencana pengukuran, laporan dampak, dan verifikasi. Dikerjakan bersama tim sebagai studi kasus Path Project."
+   }
+  ]
+ },
+ {
+  "heading": "Masalah",
+  "blocks": [
+   {
+    "t": "ul",
+    "items": [
+     "6.000 ide masuk (Januari 2024 - November 2026) dan 72 sudah diimplementasikan",
+     "Hanya 18 ide (25%) yang memiliki laporan dampak",
+     "Tahap dari implementasi ke dampak terukur memiliki konversi terendah dan waktu tunggu terlama, yaitu 120 hari"
+    ]
+   }
+  ]
+ },
+ {
+  "heading": "Proses Tim",
+  "blocks": [
+   {
+    "t": "ol",
+    "items": [
+     "Merumuskan persona dan problem statement: Innovation Manager membutuhkan data dampak yang seragam dan terverifikasi",
+     "Menyusun PRD, user story, dan acceptance criteria",
+     "Memprioritaskan kebutuhan dengan MoSCoW (7 kebutuhan Must)",
+     "Menyusun roadmap tiga rilis dalam 16 minggu",
+     "Memecah pekerjaan di Jira menjadi 4 epic, 10 user story, dan 37 task"
+    ]
+   }
+  ]
+ },
+ {
+  "heading": "Keputusan Produk",
+  "blocks": [
+   {
+    "t": "ul",
+    "items": [
+     "MVP dibatasi pada laporan dampak pertama, sehingga laporan berkala ditunda",
+     "Nilai terverifikasi dicatat terpisah dari nilai klaim agar angka tidak dibesar-besarkan",
+     "Jumlah pengingat dibatasi agar tidak menambah beban pengguna"
+    ]
+   }
+  ]
+ },
+ {
+  "heading": "Eksekusi Agile (Simulasi di Jira)",
+  "blocks": [
+   {
+    "t": "img",
+    "src": "assets/img/projects/jira-board.jpg",
+    "text": "Sprint board: pekerjaan dipantau melalui lima status, dari To Do sampai Done."
+   },
+   {
+    "t": "img",
+    "src": "assets/img/projects/jira-backlog.jpg",
+    "text": "Sprint backlog: Sprint 1 berisi 13 work item untuk membangun alur inti."
+   },
+   {
+    "t": "img",
+    "src": "assets/img/projects/jira-timeline.jpg",
+    "text": "Timeline: urutan sprint dan dependensi antarpekerjaan."
+   },
+   {
+    "t": "img",
+    "src": "assets/img/projects/jira-bug.jpg",
+    "text": "Tiket bug simulasi: skenario, perilaku yang diharapkan, dan kriteria verifikasi."
+   }
+  ]
+ },
+ {
+  "heading": "Target Keberhasilan",
+  "blocks": [
+   {
+    "t": "ul",
+    "items": [
+     "Ide dengan dampak terverifikasi naik dari 25% menjadi 60%",
+     "Median waktu sampai dampak pertama terukur turun dari 120 hari menjadi maksimal 90 hari"
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Angka di atas adalah target rancangan, belum hasil implementasi."
+   }
+  ]
+ }
+]},
  {
   "id": "p1",
   "type": "project",
