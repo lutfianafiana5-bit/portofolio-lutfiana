@@ -2,9 +2,6 @@
 
 Open to internship: Product Management, Project Management, Data Analyst, Data Science.
 
-Situs statis (HTML, CSS, JavaScript). Isi konten ada di `js/data.js`.
+**Lihat portofolio:** https://lutfianafiana5-bit.github.io/portofolio-lutfiana/
 
-## Link per posisi
-- `?role=pm`
-- `?role=project`
-- `?role=data`
+Dibuat dengan HTML, CSS, dan JavaScript.
